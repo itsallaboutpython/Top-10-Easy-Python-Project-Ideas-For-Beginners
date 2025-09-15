@@ -1,5 +1,4 @@
 import time
-
 def set_countdown():
     seconds = int(input("Enter amount of seconds: "))
     print('Countdown starts now...')
@@ -13,12 +12,13 @@ def set_countdown():
     print("\nCountdown ended...\n")
 
 print("===== Welcome to Countdown Timer =====")
-while 1:
+Flag = True
+while Flag:
     choice = input("Do you want to set a countdown (y/n): ")
     if 'y' in choice.lower():
         set_countdown()
     elif 'n' in choice.lower():
         print('Exiting...')
-        break
+        Flag = False
     else:
         print('Invalid input...please try again')
