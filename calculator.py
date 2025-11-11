@@ -1,23 +1,25 @@
-print("===== Welcome to Calculator App =====\n")
-while 1:
-    print("What would you like to do:-")
-    print("1. Addition")
-    print("2. Subtraction")
-    print("3  Multiplication")
-    print("4. Division")
-    print("5. Exit")
-    choice = int(input("Enter your choice: "))
-    num1 = int(input("Enter first number: "))
-    num2 = int(input("Enter second number: "))
-    if choice == 1:    
-        print("Output: ", num1+num2)
-    elif choice == 2:
-        print("Output: ", num1-num2)
-    elif choice == 3:
-        print("Output: ", num1*num2)
-    elif choice == 4:
-        print("Output: ", num1/num2)
-    elif choice == 5:
-        print("Exiting...")
-        break
-    print()
+"""
+Calculator module for TDD demo (GREEN phase).
+Фаза GREEN — все функции реализованы корректно и проходят тесты.
+Цель: все тесты должны завершаться успешно.
+"""
+
+import math
+
+def add(a, b): return a + b
+def subtract(a, b): return a - b
+def multiply(a, b): return a * b
+def divide(a, b):
+    if b == 0:
+        raise ZeroDivisionError("Division by zero")
+    return a / b
+
+
+
+
+
+
+
+
+
+
